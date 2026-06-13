@@ -1,0 +1,19 @@
+# ---- 下载 & 数据抓取 ----
+yt-dlp>=2024.0.0
+ddgs>=5.0.0               # 原 duckduckgo-search 改名
+# ---- 本地 AI ----
+ollama>=0.3.0             # 本地大模型客户端（连 localhost:11434）
+faster-whisper>=1.0.0     # STT 兜底（无自带字幕时，CPU 跑 small 模型）
+# ---- 语音合成 ----
+edge-tts>=6.1.0           # 免费英文男声，不吃显卡
+# ---- 视频处理 ----
+moviepy>=1.0.3            # 可选；核心走 ffmpeg 子进程更稳
+imageio-ffmpeg>=0.4.9
+# ---- 工具 ----
+requests>=2.31.0
+PyYAML>=6.0
+srt>=3.5.3                # SRT 解析/生成
+rich>=13.0.0              # 终端日志/进度
+
+# 注: ffmpeg 本体为系统命令(已装)，不在 pip。
+#     Ollama 引擎与 qwen2.5:7b 模型单独安装，不在 pip。

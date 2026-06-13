@@ -1,0 +1,22 @@
+niche:
+  ai:
+    - artificial intelligence
+    - AI news
+    - machine learning
+  finance:
+    - finance
+    - stock market
+    - investing
+  health:
+    - health
+    - wellness
+    - medical research
+top_n: 10
+model: qwen2.5:7b
+voice: en-US-GuyNeural
+work_dir: work
+whisper_model: small
+out_width: 1280
+out_height: 720
+out_fps: 30
+subtitle_style: FontName=Microsoft YaHei,FontSize=18,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=2,Shadow=0,MarginV=24,Alignment=2

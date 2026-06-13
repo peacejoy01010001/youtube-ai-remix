@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+work/
+.claude/
+*.debug.json
+
+# Internal dev files (kept locally, not published)
+Project_Context.txt
+TASKS.md
+tools/
